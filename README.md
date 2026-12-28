@@ -236,4 +236,4 @@ combo8-genz-icp-point-lio/
 
 ---
 
-For a visual overview of how the algorithm behaves across different environments, you can watch the [GenZ-ICP demo video](https://www.youtube.com/watch?v=CU6aAiTIO6Y).
+For a visual overview of how the algorithm behaves across different environments, you can watch [my demo video](https://drive.google.com/file/d/1SagOO56QCHMd99PhCpbeuEoxXRxLYBIA/view?usp=drive_link) or [GenZ-ICP demo video](https://www.youtube.com/watch?v=CU6aAiTIO6Y).
